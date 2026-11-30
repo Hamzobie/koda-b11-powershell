@@ -1,4 +1,4 @@
-cd Documnets
+cd Documents
 
 
 
